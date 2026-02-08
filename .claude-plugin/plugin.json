@@ -1,0 +1,24 @@
+{
+  "name": "agent-skills-best-practices",
+  "description": "Expert guidance for creating, scaffolding, and reviewing high-quality Agent Skills (SKILL.md). Covers YAML frontmatter, progressive disclosure, MCP integration, source fidelity, testing, and distribution.",
+  "version": "1.0.0",
+  "author": {
+    "name": "FeatBit",
+    "email": "contact@featbit.co"
+  },
+  "homepage": "https://github.com/featbit/skills-build-best-practice",
+  "repository": "https://github.com/featbit/skills-build-best-practice",
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "agent-skills",
+    "best-practices",
+    "skill-development",
+    "SKILL.md",
+    "scaffolding",
+    "progressive-disclosure",
+    "MCP",
+    "claude-code",
+    "coding-agent"
+  ]
+}
